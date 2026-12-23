@@ -228,3 +228,7 @@ storybook-static
 
 # Yarn Integrity file
 .yarn-integrity
+
+# Git worktrees（并发开发隔离目录，不入库）
+.worktrees/
+.claude/worktrees/
